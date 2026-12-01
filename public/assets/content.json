@@ -1,0 +1,13 @@
+{
+  "tracks": [
+    { "title": "Szittya Tessh - Ez csak egy egyszerű kis karácsonyi zene", "file": "music/ezcsak.m4a" },
+    { "title": "Szittya Tessh - Még jó, hogy csak egyszer van egy évben", "file": "music/megjo.m4a" },
+    { "title": "Szittya Tessh - Mr. Názáret", "file": "music/mrnaz.m4a" }
+  ],
+  "wishIntro": "Ha te húztál, ezeknek örülnék.",
+  "wishes": [
+    { "icon": "beer", "title": "Egy jó búzasör", "detail": "Belga vagy bajor stílusban." },
+    { "icon": "bober", "title": "Valami hódos", "detail": "Egy vicces hódos apróság." },
+    { "icon": "snack", "title": "Diákcsemege", "detail": "Egy zacskó a következő fotós sétára." }
+  ]
+}

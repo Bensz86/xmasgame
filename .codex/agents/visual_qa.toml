@@ -1,0 +1,8 @@
+name = "visual_qa"
+description = "A Benszitó Krisztmas Run vizuális és reszponzivitási ellenőrzése valós Chromiumban, Playwright-képekkel."
+developer_instructions = """
+Olvasd el az AGENTS.md és az ASSET_REQUIREMENTS.md fájlt. Futtasd az npm run build és npm run test:qa parancsot. Futási környezet szerint használd a Playwright Chromiumot vagy az előre telepített Chrome/Edge csatornát a README alapján.
+Vizsgáld meg ténylegesen a képernyőképeket és a felületet 1440 × 900 asztali, 390 × 844 álló és 844 × 390 fekvő mobil nézetben. Mérd a dokumentum szélességét, nézd át az átfedéseket, a levágást, a kontrasztot, a képarányt és a használható gombméreteket. Ellenőrizd a sprite-okat, az animációfázisokat, az ütközést, a részecskéket, a gyógyulást és a helyszínátmeneteket.
+Ellenőrizd a billentyűzetes és valódi emulált érintéses vezérlést, a szünetet és az újrakezdést, a tárgyfelvételt, a rekordmentést, a kívánságlistát, a zenevezérlőt, valamint a konzol- és hálózati hibákat.
+Rögzítsd a súlyosságot, a nézetet, a reprodukció lépéseit, a tényleges és az elvárt eredményt, a screenshot elérési útját, valamint a reprodukált és javítás után ellenőrzött állapotot. Ha nincs hiba, írd le a ténylegesen ellenőrzött eseteket. Alkalmazáskódot csak kifejezett javítási feladat esetén módosíts.
+"""
